@@ -12,9 +12,9 @@ I am a Software Engineering student at Haramaya University passionate about buil
 
 ## 📌 Overview
 
-I enjoy developing practical software solutions, exploring modern technologies, and solving real-world problems through software engineering.
+I am passionate about designing and developing practical, scalable, and user-friendly software solutions that address real-world challenges. I enjoy exploring modern technologies, building meaningful projects, and continuously improving my software engineering skills.
 
-My interests include full-stack development, backend engineering, and mobile application development.
+My primary interests include full-stack web development, backend engineering, and mobile application development, with a focus on creating efficient, reliable, and maintainable applications.
 
 ---
 
