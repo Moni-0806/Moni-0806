@@ -50,7 +50,6 @@ My primary interests include full-stack web development, backend engineering, an
     </tr>
   </tbody>
 </table>
----
 
 
 
