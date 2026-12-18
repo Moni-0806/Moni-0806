@@ -13,11 +13,9 @@ I am a Software Engineering student at Haramaya University passionate about buil
 ## 📌 Overview
 
 I am passionate about designing and developing practical, scalable, and user-friendly software solutions that address real-world challenges. I enjoy exploring modern technologies, building meaningful projects, and continuously improving my software engineering skills.
-
 My primary interests include full-stack web development, backend engineering, and mobile application development, with a focus on creating efficient, reliable, and maintainable applications.
 
 ---
-
 
 
 ## 🛠️ Skills & Technologies
@@ -60,7 +58,6 @@ My primary interests include full-stack web development, backend engineering, an
 </table>
 
 ---
-
 
 
 ## 🎓 Education
