@@ -51,11 +51,6 @@ My primary interests include full-stack web development, backend engineering, an
   </tbody>
 </table>
 ---
-## 🎓 Education
-
-**Haramaya University**
-
-Bachelor's Degree in Software Engineering
 
 
 
