@@ -31,18 +31,7 @@ My interests include full-stack development, backend engineering, and mobile app
 
 ---
 
-## 🚀 Featured Projects
 
-### 🏥 Nimona Medical Center
-Hospital Management System for managing doctors, patients, appointments, and medical services.
-
-### 💬 MERN Chat App
-A real-time messaging application built with the MERN stack.
-
-### 💻 Remote Interview Platform
-A platform designed to support online interview management.
-
----
 
 ## 🎓 Education
 
