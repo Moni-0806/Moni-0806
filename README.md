@@ -6,7 +6,6 @@
 I am a Software Engineering student at Haramaya University passionate about building modern, scalable, and user-friendly web and mobile applications.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square)](https://nimona-dida.vercel.app/)
-
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail&logoColor=white)](mailto:nimonadida0@gmail.com)
 
 ---
