@@ -22,15 +22,42 @@ My primary interests include full-stack web development, backend engineering, an
 
 ## 🛠️ Skills & Technologies
 
-| Category | Technologies |
-|:---|:---|
-| **Full Stack & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,nextjs,ts,tailwind,react,html,css,php&perline=8" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" /> |
-|  |  |
-| **Mobile App Development** | <img src="https://skillicons.dev/icons?i=flutter" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" /> |
-|  |  |
-| **Databases & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,appwrite,firebase,supabase,mysql&perline=8" height="40" /> |
-|  |  |
-| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,figma,vscode&perline=8" height="40" /> |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="25%" align="left">Category</th>
+      <th width="75%" align="left">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="25%"><b>Full Stack & APIs</b></td>
+      <td width="75%">
+        <img src="https://skillicons.dev/icons?i=nodejs,nextjs,ts,tailwind,react,html,css,php&perline=8" height="35" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="35" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>Mobile App Development</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=flutter" height="35" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>Databases & Cloud</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=postgres,mongodb,appwrite,firebase,supabase,mysql" height="35" />
+      </td>
+    </tr>
+    <tr>
+      <td><b>Tools & DevOps</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,figma,vscode" height="35" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
