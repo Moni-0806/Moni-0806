@@ -20,33 +20,18 @@ My primary interests include full-stack web development, backend engineering, an
 ---
 
 
+
 ## 🛠️ Skills & Technologies
 
-### FULL STACK & APIs
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nextjs,ts,tailwind,react,html,css,php,express" />
-</p>
-
-### MOBILE APP DEVELOPMENT
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,reactnative" />
-</p>
-
-### DATABASES & CLOUD
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,appwrite,firebase,supabase,mysql" />
-</p>
-
-### TOOLS & DEVOPS
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,figma,vscode" />
-</p>
+| Category | Technologies |
+|:---|:---|
+| **Full Stack & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,nextjs,ts,tailwind,react,html,css,php&perline=8" height="30" /> |
+| **Mobile App Development** | <img src="https://skillicons.dev/icons?i=flutter,reactnative&perline=8" height="30" /> |
+| **Databases & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,appwrite,firebase,supabase,mysql&perline=8" height="30" /> |
+| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,figma,vscode&perline=8" height="30" /> |
 
 ---
+
 
 
 ---
