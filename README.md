@@ -41,9 +41,5 @@ Bachelor's Degree in Software Engineering
 
 ---
 
-## 📫 Connect With Me
 
-- Portfolio: YOUR_PORTFOLIO_URL
-- GitHub: https://github.com/Moni-0806
-- LinkedIn: YOUR_LINKEDIN_URL
 
