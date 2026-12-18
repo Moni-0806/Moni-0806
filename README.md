@@ -25,7 +25,7 @@ My primary interests include full-stack web development, backend engineering, an
 | Category | Technologies |
 |:---|:---|
 | **Full Stack & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,nextjs,ts,tailwind,react,html,css,php&perline=8" height="30" /> |
-| **Mobile App Development** | <img src="https://skillicons.dev/icons?i=flutter" height="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" /> Flutter · React Native |
+| **Mobile App Development** | <img src="https://skillicons.dev/icons?i=flutter" height="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" /> |
 | **Databases & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,appwrite,firebase,supabase,mysql&perline=8" height="30" /> |
 | **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,figma,vscode&perline=8" height="30" /> |
 
