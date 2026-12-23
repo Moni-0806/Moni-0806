@@ -2,7 +2,9 @@
 </h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=25&duration=1200&pause=300&color=38BDF8&center=true&vCenter=true&width=950&height=60&lines=Software+Engineering+Student;Full-Stack+Developer;Mobile+App+Developer&repeat=true" alt="Animated professional titles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=25&duration=1200&pause=300&color=38BDF8&center=true&vCenter=true&width=950&height=55&lines=Software+Engineering+Student" alt="Software Engineering Student" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=25&duration=1200&pause=300&color=A78BFA&center=true&vCenter=true&width=950&height=55&lines=Full-Stack+Developer" alt="Full-Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=25&duration=1200&pause=300&color=34D399&center=true&vCenter=true&width=950&height=55&lines=Mobile+App+Developer" alt="Mobile App Developer" />
 </div>
 
 I am a Software Engineering student at Haramaya University passionate about building modern, scalable, and user-friendly web and mobile applications.
