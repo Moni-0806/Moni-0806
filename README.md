@@ -1,7 +1,9 @@
 # 👋 Hi, I'm Nimona Dida Kebeba
 </h1>
 
-### Software Engineering Student | Full-Stack Developer | Mobile App Developer
+ <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=23&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=900&height=55&lines=Software+Engineering+Student;Full-Stack+Developer;Mobile+App+Developer&repeat=true" alt="Animated professional titles" />
+</div>
 
 I am a Software Engineering student at Haramaya University passionate about building modern, scalable, and user-friendly web and mobile applications.
 
