@@ -1,5 +1,4 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=35&duration=1800&pause=400&color=38BDF8&center=true&vCenter=true&width=750&lines=👋+Hi,+I'm+Nimona+Dida+Kebeba;👋+Hi,+I'm+Nimona+Dida+Kebeba;👋+Hi,+I'm+Nimona+Dida+Kebeba&repeat=true" alt="Hi, I'm Nimona Dida Kebeba" />
+# 👋 Hi, I'm Nimona Dida Kebeba
 </h1>
 
 ### Software Engineering Student | Full-Stack Developer | Mobile App Developer
