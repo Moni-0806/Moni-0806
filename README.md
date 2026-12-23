@@ -2,65 +2,7 @@
 </h1>
 
 <div align="center">
-  <svg width="100%" height="65" viewBox="0 0 950 65"
-       xmlns="http://www.w3.org/2000/svg">
-
-    <style>
-      .title {
-        font-family: 'Montserrat', Arial, sans-serif;
-        font-size: 27px;
-        font-weight: 900;
-        text-anchor: middle;
-        opacity: 0;
-      }
-
-      .title-1 {
-        fill: #38BDF8;
-        animation: show1 6s infinite;
-      }
-
-      .title-2 {
-        fill: #A78BFA;
-        animation: show2 6s infinite;
-      }
-
-      .title-3 {
-        fill: #34D399;
-        animation: show3 6s infinite;
-      }
-
-      @keyframes show1 {
-        0%, 30% { opacity: 1; }
-        33%, 97% { opacity: 0; }
-        100% { opacity: 1; }
-      }
-
-      @keyframes show2 {
-        0%, 32% { opacity: 0; }
-        33%, 63% { opacity: 1; }
-        66%, 100% { opacity: 0; }
-      }
-
-      @keyframes show3 {
-        0%, 65% { opacity: 0; }
-        66%, 97% { opacity: 1; }
-        100% { opacity: 0; }
-      }
-    </style>
-
-    <text class="title title-1" x="475" y="43">
-      Software Engineering Student
-    </text>
-
-    <text class="title title-2" x="475" y="43">
-      Full-Stack Developer
-    </text>
-
-    <text class="title title-3" x="475" y="43">
-      Mobile App Developer
-    </text>
-
-  </svg>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=25&duration=1200&pause=300&color=38BDF8&center=true&vCenter=true&width=950&height=60&lines=Software+Engineering+Student;Full-Stack+Developer;Mobile+App+Developer&repeat=true" alt="Animated professional titles" />
 </div>
 
 I am a Software Engineering student at Haramaya University passionate about building modern, scalable, and user-friendly web and mobile applications.
