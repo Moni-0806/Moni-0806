@@ -4,8 +4,17 @@
 
 I am a Software Engineering student at Haramaya University passionate about building modern, scalable, and user-friendly web and mobile applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square)](https://nimona-dida.vercel.app/)[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail&logoColor=white)](mailto:nimonadida0@gmail.com)
----
+ <div align="center">
+
+<a href="https://nimona-dida.vercel.app/">
+  <img src="https://img.shields.io/badge/🌐_PORTFOLIO-EXPLORE_MY_WORK-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111827" height="48" alt="Visit My Portfolio" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:nimonadida0@gmail.com">
+  <img src="https://img.shields.io/badge/✉_EMAIL-GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111827" height="48" alt="Contact Me by Email" />
+</a>
+
+</div>
 ## 📌 Overview
 I am passionate about designing and developing practical, scalable, and user-friendly software solutions that address real-world challenges. I enjoy exploring modern technologies, building meaningful projects, and continuously improving my software engineering skills.
 My primary interests include full-stack web development, backend engineering, and mobile application development, with a focus on creating efficient, reliable, and maintainable applications.
